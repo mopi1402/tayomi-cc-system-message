@@ -1,6 +1,6 @@
 {
   "name": "@tayomi/cc-system-message",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "description": "What a Claude Code hook says to the operator through `systemMessage`, dressed to be seen: an accent header over a box that stays square under ANSI and wide glyphs.",
   "sideEffects": false,
