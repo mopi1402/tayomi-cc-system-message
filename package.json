@@ -1,0 +1,46 @@
+{
+  "name": "@tayomi/cc-system-message",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "What a Claude Code hook says to the operator through `systemMessage`, dressed to be seen: an accent header over a box that stays square under ANSI and wide glyphs.",
+  "sideEffects": false,
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint \"src/**/*.ts\" --max-warnings 0"
+  },
+  "dependencies": {
+    "@tayomi/utils": "^0.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "eslint": "^10.6.0",
+    "eslint-plugin-security": "^4.0.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.62.1",
+    "vitest": "^4.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mopi1402/tayomi-cc-system-message.git"
+  }
+}
