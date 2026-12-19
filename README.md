@@ -2,14 +2,7 @@
 
 **A message from your Claude Code hook that gets seen: a header and a box, drawn in the terminal.**
 
-```
-⚠  my plugin · backend unreachable
-╭────────────────────────────────────────────╮
-│ localhost:8000 did not accept a connection │
-├────────────────────────────────────────────┤
-│ start it, then reload                      │
-╰────────────────────────────────────────────╯
-```
+<img src="docs/images/notice.svg" alt="An orange header reading: my plugin, backend unreachable, over a box holding two facts, a divider, and the action to take" width="520"/>
 
 A hook speaks to the person at the terminal through `systemMessage`. This package draws that
 message. Nothing else to install or wire.
